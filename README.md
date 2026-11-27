@@ -62,18 +62,6 @@ You need JDK 17 or newer, Maven 3.9 or newer, and Apache Tomcat 10.1 or newer. T
 
 Finora creates `finora.keyring` beside the database on first startup. Back up that file securely. Existing plaintext finance records in an earlier Finora database are encrypted automatically on startup.
 
-## Publish a classroom demo on Render
-
-The repository includes a Dockerfile and [`render.yaml`](render.yaml) for a one-service Render Blueprint. The example uses a Singapore region, a small paid web-service plan, and a 1 GB persistent disk. Render's free web services cannot attach persistent disks, so they are not suitable for this SQLite-and-keyring setup. Review the current plan and disk charges in Render before creating the service.
-
-1. Sign in to Render and choose **New → Blueprint**.
-2. Connect the public GitHub repository [`devanshc962-gif/Finora`](https://github.com/devanshc962-gif/Finora), select `main`, and review the resources from `render.yaml`. Creating the Blueprint provisions paid hosting and persistent storage.
-3. When prompted, enter `FINORA_ADMIN_EMAIL` and a new, unique `FINORA_ADMIN_PASSWORD` of at least 12 characters. Do not reuse a Gmail or other personal-account password. These values are entered in Render and are not stored in this repository.
-4. Create the Blueprint and wait for the first deployment to finish. Render displays the public `onrender.com` address in the service dashboard. Open it with `/finora/login` at the end, for example `https://your-service.onrender.com/finora/login`.
-5. Sign in with the admin credentials you entered. Registration is initially open, so reviewers can create their own accounts; you can close it later from the admin area.
-
-The hosted instance starts with a new database. It does not copy your local accounts or expenses. Keep the SQLite database and `finora.keyring` together on the mounted disk; losing the key ring makes encrypted finance records unrecoverable. Use fictional data for a public demo. This classroom app has not been hardened for real client financial records or production use (for example, it does not include account recovery or request rate limiting). See [Render's disk documentation](https://render.com/docs/disks) for persistence behavior and limitations.
-
 ## Data model
 
 - `users`: account identity, salted password hash, role, and active status.
