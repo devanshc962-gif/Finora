@@ -1,0 +1,16 @@
+.git
+.github
+.idea
+.vscode
+target
+data
+*.db
+*.db-shm
+*.db-wal
+*.keyring
+*.keyring.*
+.env
+.env.*
+!.env.example
+.DS_Store
+deliverables/*.pptx

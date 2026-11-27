@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: finora-demo
+    runtime: docker
+    plan: 0.5c-512mb
+    region: singapore
+    branch: main
+    healthCheckPath: /finora/login
+    disk:
+      name: finora-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: FINORA_DB_PATH
+        value: /var/data/finora.db
+      - key: FINORA_KEY_PATH
+        value: /var/data/finora.keyring
+      - key: FINORA_ADMIN_EMAIL
+        sync: false
+      - key: FINORA_ADMIN_PASSWORD
+        sync: false
