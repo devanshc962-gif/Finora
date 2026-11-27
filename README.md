@@ -98,9 +98,11 @@ The assignment screenshots also include a Java GUI rubric. Finora is web-based, 
 1. Problem and intended users
 2. User/admin capabilities and scope
 3. Architecture and request flow
-4. Database entities and ownership rules
+4. Database entities, ownership rules and ER diagrams
 5. Expense, budget, and goal screens
 6. Security decisions and known limitations
-7. Rubric mapping and next steps
+7. Manual testing evidence and known test gaps
+8. Suggested team contribution split
+9. Rubric mapping and next steps
 
-The project overview deck is available at [`deliverables/Finora_Project_Overview_v2.pptx`](deliverables/Finora_Project_Overview_v2.pptx).
+The final project overview deck is [`deliverables/Finora_Project_Overview_v6.pptx`](deliverables/Finora_Project_Overview_v6.pptx). It includes the user and admin walkthrough, screenshots, editable ER diagrams, manual testing evidence, and a suggested team contribution split.
